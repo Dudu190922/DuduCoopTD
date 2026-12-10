@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Promotional campaign information and coupon entry prototype.">
+  <title>Coop TD Promo Hub — Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">CT</span><span>COOP TD <small>PROMO HUB</small></span></a>
+    <nav><a href="#campaigns">Campaigns</a><a href="#redeem">Redeem</a><a href="#about">About</a></nav>
+    <a class="admin-link" href="#admin-note">Admin access</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> COMMUNITY PROMOTIONS</div>
+      <h1>Rewards start<br><span>with a code.</span></h1>
+      <p>Find campaign information and check where official Coop TD promotional offers will be announced.</p>
+      <a class="primary-btn" href="#redeem">Enter a coupon <span>→</span></a>
+      <div class="hero-foot"><span>COMMUNITY PROMO PORTAL</span><span>UNOFFICIAL PROTOTYPE</span></div>
+    </section>
+
+    <section class="section" id="campaigns">
+      <div class="section-heading"><div><div class="eyebrow">01 / UPDATES</div><h2>Current campaigns</h2></div><span class="muted">CAMPAIGN BOARD</span></div>
+      <article class="campaign-card">
+        <div class="campaign-icon">✦</div>
+        <div class="campaign-copy"><span class="tag">DEMO PLACEHOLDER</span><h3>No official campaigns connected yet</h3><p>When the game developer authorizes a promotion, verified campaign details can appear here.</p></div>
+        <span class="status">Awaiting approval</span>
+      </article>
+    </section>
+
+    <section class="section redeem-section" id="redeem">
+      <div class="section-heading"><div><div class="eyebrow">02 / COUPON</div><h2>Check a coupon</h2></div><span class="muted">DEMO ONLY</span></div>
+      <div class="redeem-panel">
+        <div><h3>Have a promotional code?</h3><p>Enter a code to preview the redemption experience.</p></div>
+        <form id="coupon-form">
+          <label for="coupon">PROMOTIONAL CODE</label>
+          <div class="input-row"><input id="coupon" name="coupon" maxlength="40" placeholder="ENTER-CODE" autocomplete="off" required><button type="submit">Check code <span>→</span></button></div>
+          <p class="form-message" id="form-message" role="status">Demo only: this page is not connected to Coop TD's redemption servers.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section admin-note" id="admin-note">
+      <div class="eyebrow">03 / ADMINISTRATION</div><h2>Campaign management</h2>
+      <p>The future administrator area will require secure sign-in. Public visitors cannot create codes, change rewards, or access redemption records.</p>
+      <div class="notice"><strong>Authorization required</strong><span>Real in-game codes require written permission and a supported API or developer-operated process from the game publisher.</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="eyebrow">04 / IMPORTANT</div><h2>About this website</h2>
+      <p>This is an independent prototype, not an official Coop TD website and not affiliated with the game publisher. It does not create, validate, or redeem real in-game rewards. Do not enter game passwords or personal account credentials here.</p>
+    </section>
+  </main>
+
+  <footer><span>COOP TD PROMO HUB · PROTOTYPE</span><span>Not affiliated with the game publisher</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
